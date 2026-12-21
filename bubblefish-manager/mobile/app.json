@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "泡泡魚場管理",
+    "slug": "bubblefish-manager",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {"supportsTablet": false, "bundleIdentifier": "com.bubblefish.manager"},
+    "plugins": ["expo-secure-store"]
+  }
+}
