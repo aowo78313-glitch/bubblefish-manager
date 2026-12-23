@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="魚之森 FISH FOREST｜孔雀魚與觀賞魚販售資訊，提供品種介紹、最新魚況、訂購及宅配詢問，歡迎加入 LINE 官方帳號。">
+  <meta name="theme-color" content="#087f8c">
+  <title>魚之森｜孔雀魚販售・觀賞魚品種與最新魚況</title>
+  <style>
+    :root{--navy:#123b50;--teal:#087f8c;--aqua:#32b8b0;--coral:#ff8066;--gold:#ffc857;--cream:#fff9ed;--ink:#183746;--muted:#55717b;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif;line-height:1.75;background:#f2fbfa}
+    a{color:inherit;text-decoration:none}.wrap{width:min(100% - 36px,1080px);margin:auto}
+    header{position:relative;z-index:2;background:#fff;border-bottom:4px solid var(--gold);box-shadow:0 5px 18px #123b5012}.nav{min-height:78px;display:flex;justify-content:space-between;align-items:center;gap:15px}.brand{font-size:24px;font-weight:900;letter-spacing:.1em;color:var(--navy)}.brand small{display:block;font-size:10px;letter-spacing:.28em;color:var(--teal);font-weight:800}.navlink{background:var(--coral);color:white;padding:9px 16px;border-radius:999px;font-size:13px;font-weight:800}
+    .hero{position:relative;overflow:hidden;padding:75px 0 68px;text-align:center;color:#fff;background:radial-gradient(circle at 15% 20%,#ffc85755 0 7%,transparent 7.5%),radial-gradient(circle at 85% 30%,#ffffff30 0 5%,transparent 5.5%),linear-gradient(125deg,#075b78 0%,#079c9b 52%,#56c7b5 100%)}
+    .hero:before,.hero:after{content:"";position:absolute;border:2px solid #ffffff35;border-radius:50%;width:180px;height:180px}.hero:before{left:-70px;bottom:-95px}.hero:after{right:-55px;top:-90px;width:230px;height:230px}.hero-inner{position:relative;z-index:1}.eyebrow{display:inline-block;padding:6px 15px;border:1px solid #ffffff80;border-radius:999px;letter-spacing:.2em;font-size:11px;font-weight:800;background:#ffffff18}.hero h1{font-size:clamp(42px,8vw,76px);line-height:1.15;letter-spacing:.12em;margin:20px 0 12px;text-shadow:0 4px 0 #064d5c55}.hero h2{font-size:clamp(18px,3vw,25px);margin:0 0 12px;color:#fff4ce}.hero p{max-width:650px;margin:0 auto 26px;color:#efffff;font-size:16px}.btn{display:inline-block;background:var(--coral);color:white;padding:14px 25px;border-radius:999px;font-weight:900;box-shadow:0 8px 0 #b94f4a55;transition:transform .2s}.btn:hover{transform:translateY(-2px)}.subbtn{display:inline-block;margin:18px 0 0;color:white;text-decoration:underline;text-underline-offset:4px;font-size:14px}
+    .ribbon{background:var(--gold);color:#624716;text-align:center;padding:12px 15px;font-weight:900;font-size:14px;letter-spacing:.04em}
+    section{padding:58px 0}.section-head{text-align:center;margin-bottom:30px}.kicker{color:var(--coral);font-weight:900;letter-spacing:.18em;font-size:11px}.section-head h2{font-size:clamp(25px,4vw,34px);margin:5px 0;color:var(--navy)}.section-head p{color:var(--muted);font-size:14px;margin:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{position:relative;overflow:hidden;min-height:220px;border-radius:23px;padding:25px;background:white;box-shadow:0 10px 28px #0c647015;border:1px solid #d8f0ed}.card:before{content:"";position:absolute;right:-25px;top:-35px;width:110px;height:110px;border-radius:50%;background:var(--bubble,#d9f5ef)}.card:nth-child(2){--bubble:#fff0ce}.card:nth-child(3){--bubble:#ffe1dc}.num{position:relative;color:var(--teal);font-size:11px;font-weight:900;letter-spacing:.16em}.card h3{position:relative;margin:14px 0 8px;color:var(--navy);font-size:20px}.card p{position:relative;color:var(--muted);font-size:14px;margin:0}.emoji{font-size:28px;display:block;margin-bottom:4px}
+    .feature{background:linear-gradient(135deg,#fff0ce,#fff9ed)}.feature-box{display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center}.feature-copy h2{font-size:30px;color:var(--navy);margin:0 0 10px}.feature-copy p{color:var(--muted);margin:0 0 20px}.feature-art{min-height:230px;border-radius:28px;background:radial-gradient(circle at 30% 30%,#fff 0 4px,transparent 5px),radial-gradient(circle at 70% 65%,#fff9 0 7px,transparent 8px),linear-gradient(140deg,#36c6b4,#087f8c);display:flex;align-items:center;justify-content:center;color:white;font-size:72px;box-shadow:inset 0 -18px 40px #075b7833}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.step{background:#fff;border-radius:18px;padding:20px;border-bottom:5px solid var(--aqua);box-shadow:0 8px 22px #123b500d}.step b{display:block;color:var(--coral);font-size:13px;letter-spacing:.12em}.step h3{margin:5px 0;color:var(--navy);font-size:17px}.step p{margin:0;color:var(--muted);font-size:13px}
+    .contact{padding:55px 0;background:linear-gradient(120deg,#123b50,#087f8c);color:white;text-align:center}.contact h2{font-size:28px;margin:0 0 8px}.contact p{color:#d9f5f1;margin:0 auto 22px;max-width:600px;font-size:14px}.contact .btn{background:var(--gold);color:#4c421f;box-shadow:0 8px 0 #795e2555}
+    footer{background:#102f40;color:#c4dcdf;padding:23px 0;text-align:center;font-size:12px}
+    @media(max-width:720px){.grid,.steps{grid-template-columns:1fr}.feature-box{grid-template-columns:1fr}.feature-art{min-height:170px}.hero{padding:58px 0 52px}.card{min-height:auto}.nav{min-height:70px}.brand{font-size:21px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav"><div class="brand">魚之森<small>FISH FOREST · ORNAMENTAL FISH</small></div><a class="navlink" href="https://line.me/R/ti/p/@361cqeee" target="_blank" rel="noopener">LINE 官方帳號 ↗</a></div></header>
+<main>
+  <section class="hero"><div class="wrap hero-inner">
+    <span class="eyebrow">FISH FOREST · AQUATIC WORLD</span>
+    <h1>魚之森</h1>
+    <h2>孔雀魚販售・觀賞魚的繽紛世界</h2>
+    <p>探索不同品種的孔雀魚與觀賞魚，掌握最新魚況、品種資訊及訂購方式。想看目前有哪些魚，歡迎直接透過 LINE 詢問。</p>
+    <a class="btn" href="https://line.me/R/ti/p/@361cqeee" target="_blank" rel="noopener">加入 LINE／詢問最新魚況</a><br>
+    <a class="subbtn" href="#fish">探索魚之森 ↓</a>
+  </div></section>
+  <div class="ribbon">🐟 孔雀魚・觀賞魚・品種介紹・最新魚況・訂購服務 🐟</div>
+  <section id="fish"><div class="wrap">
+    <div class="section-head"><span class="kicker">DISCOVER FISH FOREST</span><h2>探索魚之森</h2><p>從挑選品種到了解訂購方式，找到你喜歡的觀賞魚。</p></div>
+    <div class="grid">
+      <article class="card"><span class="emoji">🐠</span><span class="num">01 / FISH COLLECTION</span><h3>孔雀魚與觀賞魚品種</h3><p>認識不同孔雀魚及觀賞魚品種。實際供應品種、尺寸與價格，請以 LINE 最新資訊為準。</p></article>
+      <article class="card"><span class="emoji">🌈</span><span class="num">02 / LATEST FISH UPDATE</span><h3>最新魚況與照片</h3><p>魚況及數量會隨時間更新。想確認目前有貨品種或查看最新魚況，歡迎透過 LINE 詢問。</p></article>
+      <article class="card"><span class="emoji">📦</span><span class="num">03 / ORDER & DELIVERY</span><h3>訂購流程與宅配</h3><p>下單前先確認魚況、數量、包裝及配送方式，並依雙方確認的訂單內容安排。</p></article>
+    </div>
+  </div></section>
+  <section class="feature"><div class="wrap feature-box"><div class="feature-copy"><span class="kicker">FIND YOUR FAVORITE</span><h2>尋找喜歡的孔雀魚</h2><p>想知道有哪些品種、目前是否有魚，或需要飼養相關資訊？直接聯絡魚之森，依最新魚況為你提供資訊。</p><a class="btn" href="https://line.me/R/ti/p/@361cqeee" target="_blank" rel="noopener">前往 LINE 詢問</a></div><div class="feature-art" aria-hidden="true">🐟</div></div></section>
+  <section><div class="wrap"><div class="section-head"><span class="kicker">HOW TO ORDER</span><h2>簡單訂購三步驟</h2><p>先詢問、確認資訊，再安排訂購。</p></div><div class="steps"><article class="step"><b>STEP 01</b><h3>加入 LINE</h3><p>透過魚之森 LINE 官方帳號聯絡。</p></article><article class="step"><b>STEP 02</b><h3>確認魚況</h3><p>詢問品種、數量、價格與最新照片。</p></article><article class="step"><b>STEP 03</b><h3>確認訂單</h3><p>確認配送方式及訂單內容後安排。</p></article></div></div></section>
+  <section class="contact"><div class="wrap"><h2>準備好認識魚之森了嗎？</h2><p>想詢問孔雀魚品種、觀賞魚魚況或訂購資訊，歡迎加入 LINE 官方帳號。</p><a class="btn" href="https://line.me/R/ti/p/@361cqeee" target="_blank" rel="noopener">加入魚之森 LINE 官方帳號 ↗</a></div></section>
+</main>
+<footer><div class="wrap">© 魚之森 FISH FOREST｜孔雀魚販售與觀賞魚資訊</div></footer>
+</body></html>
